@@ -1,0 +1,17 @@
+# Ambienti e cache
+.venv/
+__pycache__/
+*.pyc
+.claude/
+
+# File di lavoro non pubblicati
+*.txt
+copione*.html
+copione*.pdf
+presentazione.html
+presentazione_v2.html
+presentazione_fonte*.html
+presentazione_def_v*.html
+*_v2.html
+commento_figure.md
+tecniche_statistiche.md
